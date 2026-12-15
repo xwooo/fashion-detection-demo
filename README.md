@@ -2,7 +2,7 @@
 
 基于课程示例整合 Faster R-CNN 与 DeepLabV3，使用预训练模型进行推理。提供本地 Streamlit 界面、批量处理脚本、5张测试图片和对应实验结果。
 
-课程项目仓库：[xwooo/fashion-detection-demo](https://github.com/xwooo/fashion-detection-demo)。论文、答辩PPT与讲稿见 [deliverables](deliverables/)。
+课程项目仓库：[xwooo/fashion-detection-demo](https://github.com/xwooo/fashion-detection-demo)。论文和答辩演示见 [deliverables](deliverables/)。
 
 **能力边界：** 检测人物、背包、雨伞、手提包、领带、行李箱；分割的是整个人物区域，包含服装、头发与皮肤，不能区分上衣、裤子、裙子。该系统是课程基础演示，不是完整的细粒度服装解析系统。
 
@@ -90,7 +90,7 @@ requirements-lock.txt    实际验证环境完整依赖
 examples/                测试图片及来源许可
 results/                 实际模型输出与记录
 tests/                   图像处理单元测试
-deliverables/            论文、答辩PPT和讲稿
+deliverables/            论文、答辩演示和提交说明
 ```
 
 ## 工作分工
